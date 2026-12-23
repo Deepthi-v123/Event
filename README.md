@@ -4,8 +4,8 @@
 
 - **`src/` (React + Vite + Tailwind CSS v4)**: Vibrant, portfolio-ready event management frontend with:
   - Split-screen Login / Registration / Guest-Continue flow
-  - Activities Catalog (Tier A: ₹6,000–₹8,000, Tier B: ₹3,000–₹6,000) with variant selectors & quantity steppers
-  - Decorations Gallery (Balloon & Flower Decor: ₹8,000–₹25,000)
+  - Activities Catalog  with variant selectors & quantity steppers
+  - Decorations Gallery 
   - Live Booking Builder, Team Handoff Summary, Confirmation screen & booking reference history
   - Policies Accordion & Customer Care messaging form
   - AI Text & Voice Assistant drawer (backed by server-side Gemini via `/api/assistant`, with Web Speech API voice input/read-aloud and instant catalog/policy lookup fallback)
@@ -21,5 +21,3 @@ pip install -r backend/requirements.txt
 cp backend/.env.example backend/.env
 uvicorn backend.main:app --reload --port 8000
 ```
-
-Then point the React frontend at FastAPI by setting `VITE_API_BASE_URL=http://localhost:8000` in `.env` (leave empty to use the bundled Express server).
