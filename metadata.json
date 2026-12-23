@@ -1,0 +1,6 @@
+{
+  "name": "Rainbow Events",
+  "description": "Event management and booking platform with curated activities, balloon and floral decor, live booking builder, policies, and customer care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
